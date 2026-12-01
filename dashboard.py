@@ -73,7 +73,7 @@ st.divider()
 def load_data():
 
     df = pd.read_csv(
-        "archive (1)/Sample - Superstore.csv",
+        "Sample - Superstore.csv",
         encoding="latin1"
     )
 
